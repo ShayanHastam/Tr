@@ -1,0 +1,7 @@
+discord.py>=2.4.0
+python-dotenv>=1.0.0
+
+# Optional - only needed if you run the bot on the SAME Windows PC as your
+# MT5 terminal and want live sync via /mt5_sync_live. Not required for
+# CSV-based import via /mt5_import, which works on any OS/host.
+# MetaTrader5>=5.0.45
